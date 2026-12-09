@@ -2,6 +2,8 @@
 
 Plugins that give PerkOS Runtime agents new tools: record a window, edit real footage, check a design, render a video. Each plugin lives in its own folder, has its own version and changelog, and is released on its own, so a desk can pin the exact version it was tested with.
 
+[PerkOS Runtime](https://perkos.xyz/runtime) is the desktop app of [PerkOS AI](https://perkos.xyz), where a small business runs its own team of AI agents on a shared board and approves every result.
+
 ## Layout
 
 ```
